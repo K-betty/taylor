@@ -1,0 +1,631 @@
+<html lang="zh-CN"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>泰勒·斯威夫特订婚事件：爱情、事业与时代符号的多重解读</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#A63446', // 泰勒标志性红色调
+                        secondary: '#F2EFE9', // 柔和米色背景
+                        accent: '#2E4057', // 深蓝色强调
+                        light: '#F9F7F3', // 超浅背景色
+                        dark: '#2C2C2C', // 文本深色
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Georgia', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            }
+            .transition-custom {
+                transition: all 0.3s ease-in-out;
+            }
+            .bg-blur {
+                backdrop-filter: blur(8px);
+            }
+            .album-card-hover {
+                transform: translateY(-5px);
+                box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            }
+        }
+    </style>
+</head>
+<body class="bg-secondary text-dark antialiased">
+    <!-- 导航栏 -->
+    <nav id="navbar" class="fixed w-full z-50 transition-custom bg-light/90 bg-blur shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl md:text-2xl font-bold text-primary">
+                <i class="fa fa-heart mr-2"></i>泰勒订婚事件解析
+            </h1>
+            <div class="hidden md:flex space-x-6">
+                <a href="#background" class="hover:text-primary transition-custom">事件背景</a>
+                <a href="#balance" class="hover:text-primary transition-custom">情感与事业</a>
+                <a href="#privacy" class="hover:text-primary transition-custom">隐私与公众期待</a>
+                <a href="#culture" class="hover:text-primary transition-custom">文化符号意义</a>
+                <a href="#discography" class="hover:text-primary transition-custom">经典歌曲</a>
+            </div>
+            <button id="menu-toggle" class="md:hidden text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+        <!-- 移动端菜单 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-light shadow-md">
+            <div class="container mx-auto px-4 py-2 flex flex-col space-y-3">
+                <a href="#background" class="py-2 hover:text-primary transition-custom">事件背景</a>
+                <a href="#balance" class="py-2 hover:text-primary transition-custom">情感与事业</a>
+                <a href="#privacy" class="py-2 hover:text-primary transition-custom">隐私与公众期待</a>
+                <a href="#culture" class="py-2 hover:text-primary transition-custom">文化符号意义</a>
+                <a href="#discography" class="py-2 hover:text-primary transition-custom">经典歌曲</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 头部横幅 -->
+    <header class="relative pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient-to-b from-primary/10 to-secondary">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-5xl font-bold mb-6 leading-tight text-accent">泰勒·斯威夫特订婚</h1>
+            <p class="text-xl md:text-2xl text-dark/80 max-w-3xl mx-auto">爱情、事业与时代符号的多重解读</p>
+            <div class="mt-10 inline-block">
+                <span class="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">
+                    2025年8月27日官宣
+                </span>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 w-full h-16 bg-gradient-to-t from-secondary to-transparent"></div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <!-- 事件背景与公众反应 -->
+        <section id="background" class="mb-20 scroll-mt-24">
+            <div class="flex flex-col md:flex-row gap-10">
+                <div class="md:w-1/2">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-6 text-accent flex items-center">
+                        <i class="fa fa-newspaper-o mr-3 text-primary"></i>事件背景与公众反应
+                    </h2>
+                    <div class="space-y-4 text-lg">
+                        <p>
+                            2025年8月27日，泰勒·斯威夫特以"英语老师与体育老师要结婚了"的幽默配文官宣订婚，10分钟内引发服务器瘫痪，2小时点赞量破1500万。
+                        </p>
+                        <p>
+                            这一融合职业反差萌的表述，既延续其作品中的校园浪漫叙事，又降低传播门槛成为破圈关键。
+                        </p>
+                        <p>
+                            粉丝群体呈现典型分化：部分用《Love Story》歌词呼应现实爱情，另一部分担忧隐私与事业平衡；行业层面则带动拉夫劳伦同款连衣裙20分钟售罄、Signet Jewelers股价上涨3.12%，展现文体跨界的商业影响力。
+                        </p>
+                        <div class="mt-6 p-4 bg-light rounded-lg border-l-4 border-primary">
+                            <h3 class="font-bold mb-2">传播爆点解析</h3>
+                            <p>"英语老师"（创作才女）与"体育老师"（运动员）的身份标签，精准契合大众对"文理跨界爱情"的想象，搭配新专辑《So High School》背景形成传播闭环。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden h-full">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-4 text-accent">事件传播数据</h3>
+                            <canvas id="engagementChart" height="250"></canvas>
+                        </div>
+                        <div class="bg-light p-4 grid grid-cols-2 gap-4">
+                            <div class="text-center p-3 bg-white rounded-lg shadow-sm">
+                                <p class="text-sm text-dark/60">官宣后服务器瘫痪时间</p>
+                                <p class="text-2xl font-bold text-primary">10分钟</p>
+                            </div>
+                            <div class="text-center p-3 bg-white rounded-lg shadow-sm">
+                                <p class="text-sm text-dark/60">2小时内点赞量</p>
+                                <p class="text-2xl font-bold text-primary">1500万+</p>
+                            </div>
+                            <div class="text-center p-3 bg-white rounded-lg shadow-sm">
+                                <p class="text-sm text-dark/60">同款连衣裙售罄时间</p>
+                                <p class="text-2xl font-bold text-primary">20分钟</p>
+                            </div>
+                            <div class="text-center p-3 bg-white rounded-lg shadow-sm">
+                                <p class="text-sm text-dark/60">相关公司股价涨幅</p>
+                                <p class="text-2xl font-bold text-primary">3.12%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 情感与事业的平衡视角 -->
+        <section id="balance" class="mb-20 scroll-mt-24">
+            <div class="flex flex-col md:flex-row-reverse gap-10">
+                <div class="md:w-1/2">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-6 text-accent flex items-center">
+                        <i class="fa fa-balance-scale mr-3 text-primary"></i>情感与事业的平衡视角
+                    </h2>
+                    <div class="space-y-4 text-lg">
+                        <p>
+                            泰勒的创作轨迹展现了爱情观的进化：从《Last Kiss》的青涩伤痛到《Down Bad》的清醒认知，完成从"情感受害者"到"关系主导者"的转变。
+                        </p>
+                        <p>
+                            此次订婚体现精准的事业协同——8月12日专辑官宣与8月26日订婚消息的14天时间差，避免话题对冲形成传播矩阵。
+                        </p>
+                        <p>
+                            特拉维斯"独立事业+情感支持"的特质，为其创作提供新维度，新专辑中"你投掷传球，我写下诗篇"的歌词隐喻，预示创作主题将从个人叙事转向伙伴关系。
+                        </p>
+                        <div class="mt-6 p-4 bg-light rounded-lg border-l-4 border-primary">
+                            <h3 class="font-bold mb-2">关键转变</h3>
+                            <p>泰勒已从《Love Story》的童话憧憬，进化为《Down Bad》对情感本质的理性解构，新专辑预约量突破200万印证市场对这种转变的认可。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden h-full">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-6 text-accent">创作轨迹与爱情观进化</h3>
+                            <div class="relative pl-6 border-l-2 border-primary/30 space-y-8">
+                                <div class="relative">
+                                    <div class="absolute -left-[9px] w-4 h-4 rounded-full bg-primary"></div>
+                                    <h4 class="font-bold text-lg">《Love Story》时期</h4>
+                                    <p class="text-dark/80">童话憧憬与浪漫幻想</p>
+                                    <p class="text-sm text-dark/60 mt-1">青涩的爱情叙事</p>
+                                </div>
+                                <div class="relative">
+                                    <div class="absolute -left-[9px] w-4 h-4 rounded-full bg-primary"></div>
+                                    <h4 class="font-bold text-lg">《Last Kiss》时期</h4>
+                                    <p class="text-dark/80">情感受伤与失落表达</p>
+                                    <p class="text-sm text-dark/60 mt-1">被动的受害者视角</p>
+                                </div>
+                                <div class="relative">
+                                    <div class="absolute -left-[9px] w-4 h-4 rounded-full bg-primary"></div>
+                                    <h4 class="font-bold text-lg">《Down Bad》时期</h4>
+                                    <p class="text-dark/80">情感本质的理性解构</p>
+                                    <p class="text-sm text-dark/60 mt-1">关系中的主导者姿态</p>
+                                </div>
+                                <div class="relative">
+                                    <div class="absolute -left-[9px] w-4 h-4 rounded-full bg-primary"></div>
+                                    <h4 class="font-bold text-lg">新专辑《So High School》</h4>
+                                    <p class="text-dark/80">伙伴关系与相互成就</p>
+                                    <p class="text-sm text-dark/60 mt-1">从个人叙事到关系共生</p>
+                                </div>
+                            </div>
+                            <div class="mt-8 text-center">
+                                <div class="inline-block bg-primary/10 rounded-full px-6 py-3">
+                                    <p class="text-3xl font-bold text-primary">200万+</p>
+                                    <p class="text-sm text-dark/70">新专辑预约量</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 名人隐私与公众期待的张力 -->
+        <section id="privacy" class="mb-20 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold mb-8 text-accent flex items-center">
+                <i class="fa fa-lock mr-3 text-primary"></i>名人隐私与公众期待的张力
+            </h2>
+            <div class="bg-white rounded-xl shadow-lg p-6 md:p-8 mb-8">
+                <p class="text-lg mb-6">
+                    泰勒通过"精准投喂"策略平衡隐私与公众期待：仅披露求婚场景和钻戒设计，对婚礼日期严格保密，同时以专辑彩蛋延续互动。这种"私事留白+作品补位"模式优于两类极端。
+                </p>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="p-4 border-b-2 border-primary/20">隐私管理模式</th>
+                                <th class="p-4 border-b-2 border-primary/20">核心策略</th>
+                                <th class="p-4 border-b-2 border-primary/20">公众反应</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="hover:bg-light/50 transition-custom">
+                                <td class="p-4 border-b border-gray-100 font-medium">泰勒模式</td>
+                                <td class="p-4 border-b border-gray-100">可控释放+作品补位</td>
+                                <td class="p-4 border-b border-gray-100">信任度高，互动积极</td>
+                            </tr>
+                            <tr class="hover:bg-light/50 transition-custom">
+                                <td class="p-4 border-b border-gray-100 font-medium">贝克汉姆模式</td>
+                                <td class="p-4 border-b border-gray-100">完全曝光换流量</td>
+                                <td class="p-4 border-b border-gray-100">长期质疑关系真实性</td>
+                            </tr>
+                            <tr class="hover:bg-light/50 transition-custom">
+                                <td class="p-4 border-b border-gray-100 font-medium">布兰妮模式</td>
+                                <td class="p-4 border-b border-gray-100">零铺垫突然官宣</td>
+                                <td class="p-4 border-b border-gray-100">引发操控猜测</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="mt-6 p-4 bg-primary/5 rounded-lg border-l-4 border-primary">
+                    <p class="italic">社交媒体时代，这种"叙事主动权"的掌握，成为化解隐私困境的关键。</p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-light rounded-xl p-6 shadow-sm hover:shadow-md transition-custom">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-eye text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">信息披露</h3>
+                    <p class="text-dark/80">选择性公开求婚场景和钻戒设计，保留婚礼日期等核心隐私</p>
+                </div>
+                <div class="bg-light rounded-xl p-6 shadow-sm hover:shadow-md transition-custom">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-puzzle-piece text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">互动策略</h3>
+                    <p class="text-dark/80">通过专辑彩蛋延续粉丝互动，将私人生活转化为创作素材</p>
+                </div>
+                <div class="bg-light rounded-xl p-6 shadow-sm hover:shadow-md transition-custom">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-bullhorn text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">叙事控制</h3>
+                    <p class="text-dark/80">掌握信息发布节奏，避免媒体过度解读和不实报道</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 文化符号意义与价值观变迁 -->
+        <section id="culture" class="mb-20 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold mb-8 text-accent flex items-center">
+                <i class="fa fa-sign-language mr-3 text-primary"></i>文化符号意义与价值观变迁
+            </h2>
+            <p class="text-lg mb-8">
+                这场订婚重构了三大社会认知："英语老师+体育老师"的身份组合打破文体跨界=依附关系的偏见；老矿切割钻戒与个性化刻字的组合，体现Z世代"传统仪式+现代表达"的婚恋观；两人16亿与1700万年薪的事业成就，重新定义成功爱情的标准——专业领域的相互成就。
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-xl transition-custom">
+                    <div class="h-48 bg-primary/10 flex items-center justify-center overflow-hidden">
+                        <i class="fa fa-heart text-6xl text-primary/30 group-hover:text-primary/50 transition-custom"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-accent">爱情观变迁</h3>
+                        <p class="text-dark/80">从财富依附到专业互哺，爱情不再是经济保障，而是专业领域的相互成就与精神共鸣</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-xl transition-custom">
+                    <div class="h-48 bg-primary/10 flex items-center justify-center overflow-hidden">
+                        <i class="fa fa-venus-mars text-6xl text-primary/30 group-hover:text-primary/50 transition-custom"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-accent">性别观革新</h3>
+                        <p class="text-dark/80">打破"女性必须二选一"的困境，证明女性可以同时拥有成功事业和美满爱情</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-xl transition-custom">
+                    <div class="h-48 bg-primary/10 flex items-center justify-center overflow-hidden">
+                        <i class="fa fa-shopping-bag text-6xl text-primary/30 group-hover:text-primary/50 transition-custom"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-accent">消费观转变</h3>
+                        <p class="text-dark/80">情感叙事驱动消费决策，如398美元连衣裙20分钟售罄，体现情感价值对消费的影响</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-accent text-white rounded-xl p-8">
+                <h3 class="text-xl md:text-2xl font-bold mb-4">总结思考</h3>
+                <p class="text-lg leading-relaxed">
+                    这场超越娱乐事件的文化现象，最终成为价值撕裂时代的情感黏合剂，印证了泰勒作为时代符号的社会影响力。她不仅塑造了当代流行音乐的景观，更通过个人叙事参与了社会价值观的重塑，展现了名人文化在当代社会中的复杂角色与深远影响。
+                </p>
+            </div>
+        </section>
+
+        <!-- 泰勒·斯威夫特经典歌曲 -->
+        <section id="discography" class="scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold mb-8 text-accent flex items-center">
+                <i class="fa fa-music mr-3 text-primary"></i>泰勒·斯威夫特经典歌曲
+            </h2>
+            
+            <!-- 早期乡村音乐时期 -->
+            <div class="mb-16">
+                <h3 class="text-xl font-bold mb-6 text-primary border-b pb-2">早期乡村音乐时期 (2006-2010)</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transition-custom hover:album-card-hover">
+                        <div class="h-48 bg-gradient-to-r from-yellow-400 to-amber-600 flex items-center justify-center">
+                            <i class="fa fa-heart text-white text-6xl"></i>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-lg mb-1">Love Story</h4>
+                            <p class="text-dark/70 text-sm mb-3">专辑: Fearless (2008)</p>
+                            <p class="text-dark/80">经典的罗密欧与朱丽叶式叙事，展现了泰勒对浪漫爱情的早期憧憬。</p>
+                            <div class="mt-4 flex items-center text-sm text-primary">
+                                <i class="fa fa-quote-left mr-2"></i>
+                                <span>"We were both young when I first saw you"</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transition-custom hover:album-card-hover">
+                        <div class="h-48 bg-gradient-to-r from-green-400 to-emerald-600 flex items-center justify-center">
+                            <i class="fa fa-leaf text-white text-6xl"></i>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-lg mb-1">Teardrops on My Guitar</h4>
+                            <p class="text-dark/70 text-sm mb-3">专辑: Taylor Swift (2006)</p>
+                            <p class="text-dark/80">讲述单相思的青涩情感，展现了泰勒捕捉青春期细腻情感的天赋。</p>
+                            <div class="mt-4 flex items-center text-sm text-primary">
+                                <i class="fa fa-quote-left mr-2"></i>
+                                <span>"Drew looks at me, I fake a smile so he won't see"</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transition-custom hover:album-card-hover">
+                        <div class="h-48 bg-gradient-to-r from-blue-400 to-sky-600 flex items-center justify-center">
+                            <i class="fa fa-umbrella text-white text-6xl"></i>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-lg mb-1">You Belong With Me</h4>
+                            <p class="text-dark/70 text-sm mb-3">专辑: Fearless (2008)</p>
+                            <p class="text-dark/80">关于暗恋和身份认同的叙事，展现了泰勒对青少年情感的深刻理解。</p>
+                            <div class="mt-4 flex items-center text-sm text-primary">
+                                <i class="fa fa-quote-left mr-2"></i>
+                                <span>"She's cheer captain, and I'm on the bleachers"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 流行转型时期 -->
+            <div class="mb-16">
+                <h3 class="text-xl font-bold mb-6 text-primary border-b pb-2">流行转型时期 (2012-2017)</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transition-custom hover:album-card-hover">
+                        <div class="h-48 bg-gradient-to-r from-purple-400 to-violet-600 flex items-center justify-center">
+                            <i class="fa fa-diamond text-white text-6xl"></i>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-lg mb-1">Shake It Off</h4>
+                            <p class="text-dark/70 text-sm mb-3">专辑: 1989 (2014)</p>
+                            <p class="text-dark/80">标志性的流行转型之作，展现了不被他人评价所困扰的自信态度。</p>
+                            <div class="mt-4 flex items-center text-sm text-primary">
+                                <i class="fa fa-quote-left mr-2"></i>
+                                <span>"Cause the players gonna play, play, play, play, play"</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transition-custom hover:album-card-hover">
+                        <div class="h-48 bg-gradient-to-r from-red-400 to-rose-600 flex items-center justify-center">
+                            <i class="fa fa-fire text-white text-6xl"></i>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-lg mb-1">Blank Space</h4>
+                            <p class="text-dark/70 text-sm mb-3">专辑: 1989 (2014)</p>
+                            <p class="text-dark/80">对媒体塑造的"情场老手"形象的幽默反击，展现自我嘲讽的智慧。</p>
+                            <div class="mt-4 flex items-center text-sm text-primary">
+                                <i class="fa fa-quote-left mr-2"></i>
+                                <span>"Cause we're young and we're reckless, we'll take this way too far"</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transition-custom hover:album-card-hover">
+                        <div class="h-48 bg-gradient-to-r from-gray-600 to-gray-800 flex items-center justify-center">
+                            <i class="fa fa-moon-o text-white text-6xl"></i>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-lg mb-1">Look What You Made Me Do</h4>
+                            <p class="text-dark/70 text-sm mb-3">专辑: reputation (2017)</p>
+                            <p class="text-dark/80">对公众形象和媒体叙事的颠覆与重塑，展现了强大的自我重构能力。</p>
+                            <div class="mt-4 flex items-center text-sm text-primary">
+                                <i class="fa fa-quote-left mr-2"></i>
+                                <span>"The old Taylor can't come to the phone right now"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 成熟创作时期 -->
+            <div>
+                <h3 class="text-xl font-bold mb-6 text-primary border-b pb-2">成熟创作时期 (2019-至今)</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transition-custom hover:album-card-hover">
+                        <div class="h-48 bg-gradient-to-r from-orange-400 to-amber-700 flex items-center justify-center">
+                            <i class="fa fa-sun-o text-white text-6xl"></i>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-lg mb-1">cardigan</h4>
+                            <p class="text-dark/70 text-sm mb-3">专辑: folklore (2020)</p>
+                            <p class="text-dark/80">展现了叙事性歌曲创作的巅峰，通过隐喻探索复杂的情感关系。</p>
+                            <div class="mt-4 flex items-center text-sm text-primary">
+                                <i class="fa fa-quote-left mr-2"></i>
+                                <span>"When you are young, they assume you know nothing"</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transition-custom hover:album-card-hover">
+                        <div class="h-48 bg-gradient-to-r from-pink-400 to-fuchsia-600 flex items-center justify-center">
+                            <i class="fa fa-heartbeat text-white text-6xl"></i>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-lg mb-1">Willow</h4>
+                            <p class="text-dark/70 text-sm mb-3">专辑: evermore (2020)</p>
+                            <p class="text-dark/80">探索坚定不移的爱情与命运的交织，音乐风格更加实验性。</p>
+                            <div class="mt-4 flex items-center text-sm text-primary">
+                                <i class="fa fa-quote-left mr-2"></i>
+                                <span>"I'm like the water when your ship rolled in that night"</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transition-custom hover:album-card-hover">
+                        <div class="h-48 bg-gradient-to-r from-blue-600 to-indigo-800 flex items-center justify-center">
+                            <i class="fa fa-star text-white text-6xl"></i>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-lg mb-1">Down Bad</h4>
+                            <p class="text-dark/70 text-sm mb-3">专辑: Midnights (2022)</p>
+                            <p class="text-dark/80">对情感本质的理性解构，展现了从情感受害者到关系主导者的转变。</p>
+                            <div class="mt-4 flex items-center text-sm text-primary">
+                                <i class="fa fa-quote-left mr-2"></i>
+                                <span>"I'm down bad, I'm down bad for you"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-12 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-xl font-bold mb-2">泰勒·斯威夫特订婚事件分析</h3>
+                    <p class="text-white/60">爱情、事业与时代符号的多重解读</p>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-custom">
+                        <i class="fa fa-twitter"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-custom">
+                        <i class="fa fa-facebook"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-custom">
+                        <i class="fa fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-custom">
+                        <i class="fa fa-youtube-play"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-white/10 mt-8 pt-8 text-center text-white/60 text-sm">
+                <p>© 2025 泰勒·斯威夫特事件分析 | 仅供研究参考</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-2', 'shadow');
+                navbar.classList.remove('py-4');
+            } else {
+                navbar.classList.add('py-4');
+                navbar.classList.remove('py-2', 'shadow');
+            }
+        });
+
+        // 移动端菜单切换
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // 关闭移动菜单
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // 传播数据图表
+        const ctx = document.getElementById('engagementChart').getContext('2d');
+        const engagementChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['0分钟', '5分钟', '10分钟', '30分钟', '1小时', '2小时'],
+                datasets: [{
+                    label: '社交媒体互动量（百万）',
+                    data: [0, 4.2, 8.7, 11.3, 13.5, 15.2],
+                    borderColor: '#A63446',
+                    backgroundColor: 'rgba(166, 52, 70, 0.1)',
+                    tension: 0.4,
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    },
+                    tooltip: {
+                        mode: 'index',
+                        intersect: false,
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: {
+                            display: true,
+                            text: '互动量（百万）'
+                        }
+                    },
+                    x: {
+                        title: {
+                            display: true,
+                            text: '时间'
+                        }
+                    }
+                }
+            }
+        });
+
+        // 元素进入视口时的动画效果
+        const animateOnScroll = () => {
+            const elements = document.querySelectorAll('section > div');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementPosition < windowHeight - 100) {
+                    element.classList.add('opacity-100', 'translate-y-0');
+                    element.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        };
+
+        // 初始化元素样式
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+        });
+
+        // 初始加载和滚动时触发动画
+        window.addEventListener('load', animateOnScroll);
+        window.addEventListener('scroll', animateOnScroll);
+
+        // 歌曲卡片悬停效果增强
+        document.querySelectorAll('.hover\\:album-card-hover').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.classList.add('album-card-hover');
+            });
+            card.addEventListener('mouseleave', function() {
+                this.classList.remove('album-card-hover');
+            });
+        });
+    </script>
+
+
+</body></html>
+    
